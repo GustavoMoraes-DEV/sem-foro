@@ -30,3 +30,5 @@ Durante o desenvolvimento deste projeto foram praticados os seguintes conceitos:
 - Visual Studio Code
 - Git e GitHub
 
+  ![imagem.wokwi](https://github.com/GustavoMoraes-DEV/sem-foro/blob/main/semaforo.png)
+
